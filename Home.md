@@ -1,5 +1,7 @@
 Welcome to the bedita-sdk-js wiki!
 
+bedita-sdk-js provides a basic development kit in javascript for bedita4 developer.
+
 # How to publish on npm
 
 1. Edit `package.json` and set a new version, i.e.: `"version": "4.0.0-alpha.10",`
