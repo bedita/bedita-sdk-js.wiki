@@ -1,8 +1,13 @@
 Welcome to the bedita-sdk-js wiki!
 
 bedita-sdk-js provides a basic development kit in javascript for bedita4 developer.
+You can find main `collections`, `factories` and `models` objects in the corresponding `src` folders.
 
-# How to publish on npm
+# Install
+
+`npm install bedita-sdk-js`
+
+# Publish on npm
 
 1. Edit `package.json` and set a new version, i.e.: `"version": "4.0.0-alpha.10",`
 2. Create and push tag:
